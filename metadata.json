@@ -1,0 +1,6 @@
+{
+  "name": "Surah Indexer",
+  "description": "Smart Quran Surah 1-114 auto-selector, accessibility auto-clicker for file managers, and scripted SD card batch mover/copier.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

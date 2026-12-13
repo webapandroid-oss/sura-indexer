@@ -1,0 +1,5 @@
+<resources>
+    <string name="app_name">Surah Indexer</string>
+    <string name="accessibility_service_label">Surah Indexer Auto-Selector</string>
+    <string name="accessibility_service_description">Automates sequential Quran Surah (1-114) selection by long-pressing the first Surah, single-tapping subsequent Surahs in exact Quranic order, and executing Move or Copy to your scripted SD card folder in file managers.</string>
+</resources>

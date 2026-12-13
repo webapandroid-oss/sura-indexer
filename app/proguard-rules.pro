@@ -1,0 +1,2 @@
+-keep class com.android.abdullah.app.surahindex.quranulkarim.MainActivity { *; }
+-keep class com.android.abdullah.app.surahindex.quranulkarim.service.SurahIndexerAccessibilityService { *; }
